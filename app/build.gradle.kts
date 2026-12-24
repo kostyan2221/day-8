@@ -1,0 +1,28 @@
+plugins {
+    id("finpulse.app")
+    alias(libs.plugins.hilt)
+}
+dependencies {
+    implementation(project(":core:model"))
+    implementation(project(":core:database"))
+    implementation(project(":core:network"))
+    implementation(project(":core:ui"))
+    implementation(project(":feature:dashboard"))
+    implementation(project(":feature:transactions"))
+    implementation(project(":feature:budgets"))
+    implementation(project(":feature:analytics"))
+    implementation(project(":feature:settings"))
+    implementation(platform(libs.compose.bom))
+    implementation(libs.compose.ui)
+    implementation(libs.compose.material3)
+    implementation(libs.compose.activity)
+    implementation(libs.navigation.compose)
+    implementation(libs.lifecycle.viewmodel.compose)
+    implementation(libs.hilt.android)
+    implementation(libs.hilt.navigation.compose)
+    ksp(libs.hilt.compiler)
+    implementation(libs.work.runtime)
+    implementation(libs.biometric)
+    implementation(libs.paging.compose)
+    implementation(libs.coroutines.android)
+}
